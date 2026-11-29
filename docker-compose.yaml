@@ -10,7 +10,7 @@ name: postiz
 
 services:
   postiz:
-    image: ghcr.io/gitroomhq/postiz-app:v2.25.3
+    image: ghcr.io/gitroomhq/postiz-app:v2.26.0
     container_name: postiz
     restart: always
     environment:

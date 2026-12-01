@@ -38,6 +38,16 @@ services:
       THREADS_APP_SECRET: "${THREADS_APP_SECRET:-}"
       TIKTOK_CLIENT_ID: "${TIKTOK_CLIENT_ID:-}"
       TIKTOK_CLIENT_SECRET: "${TIKTOK_CLIENT_SECRET:-}"
+      # Pre-wired so a credential only needs a .env edit + restart.
+      # Empty values are harmless: the provider stays unconnected.
+      INSTAGRAM_APP_ID: "${INSTAGRAM_APP_ID:-}"
+      INSTAGRAM_APP_SECRET: "${INSTAGRAM_APP_SECRET:-}"
+      X_API_KEY: "${X_API_KEY:-}"
+      X_API_SECRET: "${X_API_SECRET:-}"
+      YOUTUBE_CLIENT_ID: "${YOUTUBE_CLIENT_ID:-}"
+      YOUTUBE_CLIENT_SECRET: "${YOUTUBE_CLIENT_SECRET:-}"
+      TIKTOK_BUSINESS_CLIENT_ID: "${TIKTOK_BUSINESS_CLIENT_ID:-}"
+      TIKTOK_BUSINESS_CLIENT_SECRET: "${TIKTOK_BUSINESS_CLIENT_SECRET:-}"
     volumes:
       - postiz-config:/config/
       - postiz-uploads:/uploads/
